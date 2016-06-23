@@ -16,4 +16,6 @@ npm update express -g
 
 npm update -g
 
+**Actualizar Node** https://quizzpot.com/blog/como-actualizar-node-js
+
 

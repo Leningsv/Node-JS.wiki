@@ -8,6 +8,12 @@ npm --version
 
 express -- version
 
-### Actualizar Express
+### Actualizar Paquetes
+
+Para actualizar node, express y npm siga las instrucciones del siguiente link: http://awebfactory.com.ar/node/482
 
 npm update express -g
+
+npm update -g
+
+

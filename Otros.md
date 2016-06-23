@@ -1,4 +1,4 @@
-### Version De paquetes instalados
+### Version de paquetes instalados
 
 npm --version
 express -- version

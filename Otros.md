@@ -1,1 +1,8 @@
-Welcome to the Node-JS wiki!
+### Version De paquetes instalados
+
+npm --version
+express -- version
+
+### Actualizar Express
+
+npm update express -g

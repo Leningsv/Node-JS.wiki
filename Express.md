@@ -10,7 +10,7 @@ Tener instalado Node.js
 
 **Creacion package.json:** `npm init`
 
-**Intacion Express:** `npm install --save express-handlebars`
+**Intacion Express:** `npm install --save express`
 
 ## Instalacion Express Generator
 

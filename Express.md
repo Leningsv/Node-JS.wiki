@@ -44,6 +44,7 @@ Tener instalado Node.js
 ### Respuesta SendFile
 
 Para Enviar una pagina como respuesta se nesesita importar path para esto se utilizara: `var path = require('path');`
+
     app.get('/',function (req, res) {
         //Envia Una Pagina Html como respuesta
         res.sendFile(path.join(__dirname+'/views/index.html'));

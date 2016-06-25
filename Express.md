@@ -15,9 +15,14 @@ Tener instalado Node.js
 **Instalacion Jade:** `npm install --save jade`
 
 **Html en Express** https://codeforgeek.com/2015/01/render-html-file-expressjs/
+
 ## Instalacion Express Generator
 
 **Sintaxis:** `express NombreProyectoExpress`
+
+### Instalacion Bower
+
+**Sintaxis:** `npm install -g bower`
 
 # Primeros Pasos
 

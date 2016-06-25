@@ -10,7 +10,9 @@ Tener instalado Node.js
 
 **Creacion package.json:** `npm init`
 
-**Intacion Express:** `npm install --save express`
+**Instalacion Express:** `npm install --save express`
+
+**Instalacion Jade:** `npm install --save jade`
 
 ## Instalacion Express Generator
 

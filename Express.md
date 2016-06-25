@@ -40,3 +40,17 @@ Tener instalado Node.js
     app.listen(app.get('port'),function () {
         console.log('Express is ejecuting press Ctrol-C to terminate')
     });
+
+### Respuesta SendFile
+
+    app.get('/',function (req, res) {
+        //Envia Una Pagina Html como respuesta
+        res.sendFile(path.join(__dirname+'/views/index.html'));
+    });
+
+### Respuesta Send Message
+
+    app.get('/',function (req, res) {
+        //Envia un texto como Respuesta
+        res.send('Hollow Word Express');
+    });

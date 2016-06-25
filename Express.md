@@ -1,5 +1,7 @@
 # Instalacion
 
+## Instalacion Express
+
 ### Requisitos
 
 Tener instalado Node.js
@@ -9,3 +11,7 @@ Tener instalado Node.js
 **Creacion package.json:** `npm init`
 
 **Intacion Express:** `npm install --save express-handlebars`
+
+## Instalacion Express Generator
+
+**Sintaxis:** express NombreProyectoExpress

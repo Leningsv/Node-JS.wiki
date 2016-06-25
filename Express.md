@@ -14,4 +14,4 @@ Tener instalado Node.js
 
 ## Instalacion Express Generator
 
-**Sintaxis:** express NombreProyectoExpress
+**Sintaxis:** `express NombreProyectoExpress`

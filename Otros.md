@@ -20,7 +20,7 @@ npm update -g
 
 # Express Mas Routing
 
-Para la implementacion de xpress mas angular se utilizara el siguiente tutorial:
+Para la implementacion de express mas angular se utilizara el siguiente tutorial:
 
 https://www.uno-de-piera.com/nodejs-express-4-y-angularjs/
 

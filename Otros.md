@@ -41,7 +41,15 @@ Una ves creado el proyecto deben al nuevo directorio.
 
     cd NombreProyecto
 
-Una ves ahi se debe modificar el app.js. esto se da ya que inicialmente el engine de express apunta a paginas .jade y nosotros tenemos que utilizar **html**
+**Instalación de Dependencias**
+
+Instalcion de Bootstrap y el angular con bower. Se debe acceder al directorio public.  `cd public`. Una ves en este directorio  ejecutar los comandos:
+
+    bower install angular
+    bower install angular-route
+    bower install bootstrap
+
+Modificar el app.js. esto se da ya que inicialmente el engine de express apunta a paginas .jade y nosotros tenemos que utilizar **html**
 
 Buscar la siguiente linea y replazar por:
 
@@ -224,8 +232,5 @@ Una ves que se tenga eso. Modificar cada elemento
         <a class="btn btn-primary col-md-12" ng-href="#">Go home</a>
     </div>
 
-A este tutorial se realizara modificación. Para la instalación del Bootstrap y el angular con bower. Se debe acceder al directorio public.  `cd public`. Una ves en este directorio  ejecutar los comandos:
 
-    bower install angular
-    bower install angular-route
-    bower install bootstrap
+### Ejecutar npm start para correr el proyecto

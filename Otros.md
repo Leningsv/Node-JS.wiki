@@ -168,7 +168,61 @@ Una ves que tengamos nuestro file **public/javascript/app.js ponemos su contenid
 
 Listo ahora se tendra que crear la estructura del routing. Para esto en public creamos la carpeta templates. Quedando de la siguiente manera **public/templates** En este direcctorio se debera crear crear el contenido del routing. 
 
+    home.html
+    login.html
+    profile.html
 
+Recuerden que el contenido varia en funcion de lo que se desee.
+
+
+Una ves que se tenga eso. Modificar cada elemento
+
+**home.html**
+
+    <div class="row">
+        <p>{{saludo}}</p>
+        <a class="btn btn-primary col-md-12" ng-href="#login">Go login</a>
+    </div>
+
+**login.html**
+
+    <!--http://bootsnipp.com/snippets/featured/compact-login-form-bs-3-->
+    <div class="row">
+    <div class="col-md-4 col-md-offset-4">
+    <div class="panel panel-default">
+        <div class="panel-heading">
+        <h3 class="panel-title">Please sign in</h3>
+    </div>
+        <div class="panel-body">
+        <form accept-charset="UTF-8" role="form">
+                <fieldset>
+            <div class="form-group">
+            <input class="form-control" placeholder="E-mail" ng-model="user.email" type="text">
+        </div>
+        <div class="form-group">
+        <input class="form-control" placeholder="Password" ng-model="user.password" 
+        type="password">
+        </div>
+        <div class="checkbox">
+            <label>
+            <input name="remember" type="checkbox" value="Remember Me"> Remember Me
+            </label>
+            </div>
+        <input class="btn btn-lg btn-success btn-block" type="button" ng-click="login(user)" 
+        value="Login">
+        </fieldset>
+            </form>
+        </div>
+    </div>
+    </div>
+    </div>
+
+**profile.html**
+
+    <div class="row">
+        <p>{{saludo}}</p>
+        <a class="btn btn-primary col-md-12" ng-href="#">Go home</a>
+    </div>
 
 A este tutorial se realizara modificación. Para la instalación del Bootstrap y el angular con bower. Se debe acceder al directorio public.  `cd public`. Una ves en este directorio  ejecutar los comandos:
 

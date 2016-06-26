@@ -41,7 +41,7 @@ Una ves creado el proyecto deben al nuevo directorio.
 
     cd NombreProyecto
 
-Una ves ahi se debe modificar el app.js. esto se da ya que inicialmente ya que el engine en express apunta por defecto a paginas .jade y nosotros tenemos que utilizar **html**
+Una ves ahi se debe modificar el app.js. esto se da ya que inicialmente el engine de express apunta a paginas .jade y nosotros tenemos que utilizar **html**
 
 Buscar la siguiente linea y replazar por:
 
@@ -62,7 +62,7 @@ Vistas a modificar:
     index.jade         -->          index.html
     layout.jade        -->          layout.html
 
-error.html
+**error.html**
 
     <!DOCTYPE html>
     <html lang="en">
@@ -78,7 +78,7 @@ error.html
     </body>
     </html>
 
-index.html
+**index.html**
 
     <!DOCTYPE html>
     <html lang="en" ng-app="app">
@@ -101,9 +101,72 @@ index.html
         </body>
     </html>
 
-layout.html
+**layout.html**
 
 Cualquier cosa
+
+Ahora tendremos que implementar la funcionalidad de angular para esto dirigirse al siguiente directorio y **public/javascript** y creamos **app.js** o cualquier. esta pagina contiene la programación de angular y debe ser en public ya que express utiliza este directorio para acceder al contenido del proyecto.
+
+###Implementacion Routing
+
+Una ves que tengamos nuestro file **public/javascript/app.js ponemos su contenido.
+
+    var app = angular.module("app", ["ngRoute"]);
+    
+    app.config(function($routeProvider)
+    {
+        $routeProvider.when("/", {
+            templateUrl : "templates/home.html",
+            controller : "homeCtrl"
+        })
+        .when("/login", {
+            templateUrl : "templates/login.html",
+            controller : "loginCtrl"
+        })
+        .when("/profile", {
+        templateUrl: "templates/profile.html",
+        controller: "profileCtrl"
+        })
+        .otherwise({ redirectTo : "/" });
+    })
+    
+    app.controller('homeCtrl', ['$scope', function($scope)
+    {
+    $scope.saludo = "Hola desde la home"; 
+    }]);
+    
+    app.controller('loginCtrl', ['$scope', 'loginService', function($scope, loginService)
+    {
+    $scope.saludo = "Hola desde login"; 
+    $scope.login = function(user)
+    {
+    loginService.login('email='+user.email+'&password='+user.password).then(function(result)
+            {
+                alert(JSON.stringify(result));
+            });
+    }
+    }]);
+    
+    app.controller('profileCtrl', ['$scope', function($scope)
+    {
+    $scope.saludo = "Hola desde profile"; 
+    }]);
+    
+    app.service('loginService', ['$http', function($http)
+    {
+        var obj = {};
+        $http.defaults.headers.post["Content-Type"] = "application/x-www-form-urlencoded";
+        obj.login = function(user)
+        {
+            return $http.post('/login', user).then(function(results) 
+            {
+                return results;
+            });
+        }  
+        return obj;
+    }]);
+
+Listo ahora se tendra que crear la estructura del routing. Para esto en public creamos la carpeta templates. Quedando de la siguiente manera **public/templates** En este direcctorio se debera crear crear el contenido del routing. 
 
 
 

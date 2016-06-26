@@ -30,10 +30,10 @@ https://www.uno-de-piera.com/nodejs-express-4-y-angularjs/
 
 Creación del proyecto y sus dependencias
 
-   express NombreProyecto
-   npm install
+    express NombreProyecto
+    npm install
 
-Instalacion ejs para poder utilizar paginas **html** en lugar de **jade**
+Instalación ejs para poder utilizar paginas **html** en lugar de **jade**
 
     npm install ejs --save
 
@@ -42,6 +42,70 @@ Una ves creado el proyecto deben al nuevo directorio.
     cd NombreProyecto
 
 Una ves ahi se debe modificar el app.js. esto se da ya que inicialmente ya que el engine en express apunta por defecto a paginas .jade y nosotros tenemos que utilizar **html**
+
+Buscar la siguiente linea y replazar por:
+
+    app.set('view engine', 'jade');
+
+Remplazar por:
+
+    app.engine("html", require("ejs").renderFile);
+    app.set('view engine', 'html');
+
+Con esto ya se esta diciendo a express que lea paginas html en lugar de jade
+
+Seguido de esto se tiene que modificar las vistas con extencion jade a vistas con extencion html. En el directorio views modificar las siguientes vistas.
+
+Vistas a modificar:
+
+    error.jade         -->          error.html
+    index.jade         -->          index.html
+    layout.jade        -->          layout.html
+
+error.html
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <title></title>
+        <meta charset="UTF-8">
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+    <body>
+        <h1><%=message%></h1>
+        <h2><%=error.status%></h2>
+        <div><%=error.stack%></div>
+    </body>
+    </html>
+
+index.html
+
+    <!DOCTYPE html>
+    <html lang="en" ng-app="app">
+        <head>
+            <title><%= title %></title>
+            <meta charset="UTF-8">
+            <link href="css/style.css" rel="stylesheet">
+            <link rel="stylesheet" type="text/css" href="bower_components/bootstrap/dist/css/bootstrap.min.css">
+            <script src="bower_components/angular/angular.min.js"></script>
+            <script src="bower_components/angular-route/angular-route.min.js"></script>
+            <script src="javascripts/app.js"></script>
+        </head>
+        <body ng-controller="homeCtrl">
+            <br>
+            <br>
+            <div class="container">
+                <div ng-view>                
+                </div>
+            </div>    
+        </body>
+    </html>
+
+layout.html
+
+Cualquier cosa
+
+
 
 A este tutorial se realizara modificación. Para la instalación del Bootstrap y el angular con bower. Se debe acceder al directorio public.  `cd public`. Una ves en este directorio  ejecutar los comandos:
 

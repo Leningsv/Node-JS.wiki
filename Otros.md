@@ -232,5 +232,4 @@ Una ves que se tenga eso. Modificar cada elemento
         <a class="btn btn-primary col-md-12" ng-href="#">Go home</a>
     </div>
 
-
-### Ejecutar npm start para correr el proyecto
+ejecutar **npm start** para correr el proyecto

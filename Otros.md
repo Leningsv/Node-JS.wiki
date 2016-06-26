@@ -35,11 +35,11 @@ Creación del proyecto y sus dependencias
 
 Instalacion ejs para poder utilizar paginas **html** en lugar de **jade**
 
-   npm install ejs --save
+    npm install ejs --save
 
 Una ves creado el proyecto deben al nuevo directorio.
 
-   cd NombreProyecto
+    cd NombreProyecto
 
 Una ves ahi se debe modificar el app.js. esto se da ya que inicialmente ya que el engine en express apunta por defecto a paginas .jade y nosotros tenemos que utilizar **html**
 

@@ -233,3 +233,5 @@ Una ves que se tenga eso. Modificar cada elemento
     </div>
 
 ejecutar **npm start** para correr el proyecto
+
+Proyecto subido con nombre **NodeAngular** revisar el git

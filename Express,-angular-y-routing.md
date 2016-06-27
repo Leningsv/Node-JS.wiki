@@ -1,4 +1,4 @@
-## Requisistos
+# Requisistos
 
 Tener instalado Node. O descargarlo del siguiente link:  https://nodejs.org/en/
 
@@ -18,7 +18,7 @@ npm update -g
 
 **Actualizar Node** https://quizzpot.com/blog/como-actualizar-node-js
 
-# Express Mas Routing
+# Express, angular y routing
 
 Para la implementacion de express mas angular se utilizara el siguiente tutorial:
 
